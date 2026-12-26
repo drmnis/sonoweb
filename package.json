@@ -1,0 +1,14 @@
+{
+  "name": "sonoweb",
+  "version": "1.0.0",
+  "description": "Turn any sound into a moving 3D network and save it as a video, in the browser",
+  "author": "Md. Nahidul Islam",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "homepage": "https://drmnis.github.io/sonoweb/",
+  "repository": { "type": "git", "url": "git+https://github.com/drmnis/sonoweb.git" },
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "mediabunny": "1.66.8" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}

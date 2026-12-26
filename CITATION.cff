@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use SonoWeb in your work, please cite it as below."
+type: software
+title: "SonoWeb: see sound as a moving network"
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+url: "https://drmnis.github.io/sonoweb/"
+repository-code: "https://github.com/drmnis/sonoweb"
+authors:
+  - family-names: Islam
+    given-names: "Md. Nahidul"
+    orcid: "https://orcid.org/0000-0002-2797-410X"
+    affiliation: "Department of Food Engineering, Gazipur Agricultural University, Bangladesh"
